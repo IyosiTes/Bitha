@@ -1,7 +1,7 @@
 :root {
   font-family: Georgia, 'Times New Roman', serif;
-  color: #2E110B;
-  background: #A18C73;
+  color: var(--ink);
+  background: var(--bg);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -10,4 +10,4 @@
 * { box-sizing: border-box; }
 body { margin: 0; min-width: 320px; min-height: 100vh; }
 button, a { font: inherit; }
-:focus-visible { outline: 3px solid #641820; outline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--burgundy); outline-offset: 3px; }
