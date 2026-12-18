@@ -1,4 +1,4 @@
-function IntroCard({ data }) {
+function IntroCard({ data, onOpen }) {
   return (
     <article className="intro-card" aria-label={data.label}>
       <div className="intro-card__stage">
@@ -17,7 +17,13 @@ function IntroCard({ data }) {
       <div className="intro-card__summary">
         <div className="intro-card__previews">
           {data.previews.map((preview) => (
-            <button className="intro-card__preview" type="button" aria-label={preview.label} key={preview.src}>
+            <button
+              className="intro-card__preview"
+              type="button"
+              aria-label={`Open photo: ${preview.photoName}`}
+              onClick={() => onOpen({ src: preview.src, alt: preview.alt })}
+              key={preview.src}
+            >
               <img src={preview.src} alt={preview.alt} />
             </button>
           ))}

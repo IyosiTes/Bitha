@@ -18,16 +18,19 @@ export const content = {
       {
         src: '/images/circle-cat.svg',
         alt: 'Placeholder image: cat photo',
+        photoName: 'cat',
         label: 'Open cat photo',
       },
       {
         src: '/images/circle-portrait.svg',
         alt: 'Placeholder image: portrait photo',
+        photoName: 'second portrait',
         label: 'Open portrait photo',
       },
       {
         src: '/images/circle-personal.svg',
         alt: 'Placeholder image: personal photo',
+        photoName: 'personal photo',
         label: 'Open personal photo',
       },
     ],
