@@ -12,6 +12,10 @@ import './styles/cards.css'
 
 function App() {
   const [lightbox, setLightbox] = useState(null)
+  const openGallery = (group) => setLightbox({ images: group.artworks, index: 0 })
+  const handleIndexChange = (index) => {
+    setLightbox((current) => current ? { ...current, index } : current)
+  }
 
   return (
     <main className="site-shell">
@@ -21,7 +25,7 @@ function App() {
           <div className="collage-column collage-column--left">
             <PortraitCard data={content.portrait} />
             <AvatarCard data={content.avatar} />
-            <SamplesCard data={content.samples} />
+            <SamplesCard data={content.samples} onOpen={openGallery} />
           </div>
           <div className="collage-column collage-column--right">
             <TouchCard data={content.touch} />
@@ -34,7 +38,7 @@ function App() {
           images={lightbox.images}
           index={lightbox.index}
           onClose={() => setLightbox(null)}
-          onIndexChange={(index) => setLightbox((current) => current ? { ...current, index } : current)}
+          onIndexChange={handleIndexChange}
         />
       )}
     </main>

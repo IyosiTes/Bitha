@@ -1,4 +1,4 @@
-function SamplesCard({ data }) {
+function SamplesCard({ data, onOpen }) {
   return (
     <article className="samples-card" aria-label={data.label}>
       <h2>{data.title}</h2>
@@ -7,7 +7,8 @@ function SamplesCard({ data }) {
           <button
             className="samples-card__tile"
             type="button"
-            aria-label={group.buttonLabel}
+            aria-label={`Open gallery: ${group.label}`}
+            onClick={() => onOpen(group)}
             key={group.id}
           >
             <img src={group.thumbnail.src} alt={group.thumbnail.alt} />

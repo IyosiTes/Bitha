@@ -24,7 +24,7 @@ function Lightbox({ images, index, onClose, onIndexChange }) {
         return
       }
 
-      if (hasMultipleImages && event.key === 'ArrowLeft') {
+      if (currentPropsRef.current.images.length > 1 && event.key === 'ArrowLeft') {
         event.preventDefault()
         currentPropsRef.current.onIndexChange(Math.max(0, currentPropsRef.current.index - 1))
       } else if (currentPropsRef.current.images.length > 1 && event.key === 'ArrowRight') {
@@ -90,6 +90,11 @@ function Lightbox({ images, index, onClose, onIndexChange }) {
           </button>
         )}
         <img className="lightbox-image" src={image.src} alt={image.alt} />
+        {hasMultipleImages && (
+          <output className="lightbox-counter" aria-live="polite" aria-atomic="true">
+            {index + 1} / {images.length}
+          </output>
+        )}
         {hasMultipleImages && (
           <button
             className="lightbox-control lightbox-control--next"
