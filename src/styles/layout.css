@@ -29,28 +29,12 @@
 
 .collage-column { display: contents; }
 
-.layout-box {
-  display: grid;
-  place-items: center;
-  min-width: 0;
-  padding: var(--space-card);
-  border-radius: var(--radius-card);
-  background: var(--card);
-  box-shadow: var(--shadow-card);
-  color: var(--burgundy);
-  font-size: clamp(0.7rem, 1.4vw, 1.25rem);
-  font-weight: 700;
-  line-height: 1.2;
-  text-align: center;
-  overflow-wrap: anywhere;
-}
-
-.layout-box--intro { grid-area: intro; aspect-ratio: 2.15 / 1; }
-.layout-box--touch { grid-area: touch; aspect-ratio: 1.2 / 1; }
-.layout-box--portrait { grid-area: portrait; aspect-ratio: 1 / 1; }
-.layout-box--avatar { grid-area: avatar; aspect-ratio: 2.1 / 1; }
-.layout-box--note { grid-area: note; aspect-ratio: 1.5 / 1; }
-.layout-box--samples { grid-area: samples; aspect-ratio: 0.8 / 1; }
+.intro-card { grid-area: intro; }
+.portrait-card { grid-area: portrait; }
+.touch-card { grid-area: touch; }
+.avatar-card { grid-area: avatar; }
+.note-card { grid-area: note; }
+.samples-card { grid-area: samples; }
 
 @media (min-width: 340px) {
   .collage-grid {
@@ -88,4 +72,3 @@
     transform: translateX(var(--overhang));
   }
 }
-

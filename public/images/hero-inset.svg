@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" role="img" aria-label="Placeholder: Hero inset">
+  <rect width="600" height="750" fill="#DAC9AE"/>
+  <circle cx="300" cy="315" r="180" fill="#A18C73" opacity="0.55"/>
+  <path d="M84 233 Q300 -6 516 233 L516 581 L84 581 Z" fill="#641820" opacity="0.82"/>
+  <rect x="12" y="12" width="576" height="726" rx="28" fill="none" stroke="#2E110B" stroke-opacity="0.25" stroke-width="12"/>
+  <text x="300" y="570" text-anchor="middle" fill="#DAC9AE" font-family="Georgia, serif" font-size="27" letter-spacing="4">IMAGE PLACEHOLDER</text>
+  <text x="300" y="615" text-anchor="middle" fill="#2E110B" font-family="Georgia, serif" font-size="24">Hero inset</text>
+</svg>

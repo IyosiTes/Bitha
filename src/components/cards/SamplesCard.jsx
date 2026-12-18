@@ -1,0 +1,22 @@
+function SamplesCard({ data }) {
+  return (
+    <article className="samples-card" aria-label={data.label}>
+      <h2>{data.title}</h2>
+      <div className="samples-card__mosaic">
+        {data.groups.map((group) => (
+          <button
+            className="samples-card__tile"
+            type="button"
+            aria-label={group.buttonLabel}
+            key={group.id}
+          >
+            <img src={group.thumbnail.src} alt={group.thumbnail.alt} />
+            <span>{group.label}</span>
+          </button>
+        ))}
+      </div>
+    </article>
+  )
+}
+
+export default SamplesCard
