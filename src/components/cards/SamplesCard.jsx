@@ -1,6 +1,6 @@
 function SamplesCard({ data, onOpen }) {
   return (
-    <article className="samples-card" aria-label={data.label}>
+    <article className="samples-card" data-entrance-card="samples" aria-label={data.label}>
       <h2>{data.title}</h2>
       <div className="samples-card__mosaic">
         {data.groups.map((group) => (

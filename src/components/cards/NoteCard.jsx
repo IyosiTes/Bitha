@@ -1,6 +1,6 @@
 function NoteCard({ data }) {
   return (
-    <article className="note-card" aria-label={data.label}>
+    <article className="note-card" data-entrance-card="note" aria-label={data.label}>
       <div className="note-card__frame">
         <img className="note-card__background" src={data.background.src} alt={data.background.alt} />
         <div className="note-card__photos">

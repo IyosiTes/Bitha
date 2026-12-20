@@ -4,14 +4,13 @@
   --burgundy: #641820;
   --ink: #2E110B;
 
-  --radius-card: clamp(20px, 2.5vw, 36px);
-  --radius-photo: clamp(14px, 1.7vw, 24px);
+  --radius-card: clamp(14px, 2cqw, 28px);
+  --radius-photo: clamp(10px, 1.5cqw, 20px);
   --radius-pill: 999px;
 
-  --space-page-block: clamp(12px, 2.2vw, 32px);
-  --space-page-inline: clamp(4px, 1.7vw, 24px);
-  --space-grid: clamp(6px, 2vw, 24px);
-  --space-card: clamp(8px, 2vw, 24px);
+  --space-page-block: clamp(8px, 1.5cqw, 20px);
+  --space-grid: clamp(7px, 2cqw, 22px);
+  --space-card: clamp(7px, 1.5cqw, 18px);
 
-  --shadow-card: 0 clamp(8px, 1.1vw, 16px) clamp(20px, 2.5vw, 36px) rgb(46 17 11 / 12%);
+  --shadow-card: 0 clamp(5px, 0.8cqw, 9px) clamp(12px, 1.8cqw, 22px) var(--ink);
 }

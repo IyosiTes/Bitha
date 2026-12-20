@@ -3,7 +3,7 @@ import { BrandIcon } from '../BrandIcons.jsx'
 
 function TouchCard({ data }) {
   return (
-    <article className="touch-card" aria-label={data.label}>
+    <article className="touch-card" data-entrance-card="touch" aria-label={data.label}>
       <div className="touch-card__panel">
         <h2>{data.title}</h2>
         <ul className="touch-card__links">

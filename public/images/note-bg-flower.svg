@@ -14,7 +14,7 @@
     </g>
   </defs>
   <rect width="1200" height="850" fill="#A18C73" />
-  <g filter="url(#soft-flowers)" opacity="0.78">
+  <g filter="url(#soft-flowers)">
     <use href="#flower" transform="translate(250 260) scale(1.25)" />
     <use href="#flower" transform="translate(850 190) scale(1.55)" />
     <use href="#flower" transform="translate(620 650) scale(1.8)" />

@@ -1,6 +1,6 @@
 function IntroCard({ data, onOpen }) {
   return (
-    <article className="intro-card" aria-label={data.label}>
+    <article className="intro-card" data-entrance-card="intro" aria-label={data.label}>
       <div className="intro-card__stage">
         <img className="intro-card__main-image" src={data.mainImage.src} alt={data.mainImage.alt} />
         <div className="intro-card__inset">

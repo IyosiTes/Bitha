@@ -3,8 +3,8 @@ export const content = {
   intro: {
     label: 'Artist introduction',
     name: 'Artist Name',
-    role: 'Your role here',
-    description: 'Your short description here.',
+    role: 'Artist',
+    description: 'Artist and maker.',
     nameImage: { src: '/images/avatar.svg', alt: '' },
     mainImage: {
       src: '/images/hero-main.svg',
@@ -47,34 +47,34 @@ export const content = {
     title: 'Touch Me',
     links: [
       {
-        platform: 'Instagram',
+        platform: 'Insta',
         icon: 'instagram',
-        handle: '@your_handle',
-        ariaLabel: 'Open Instagram profile for @your_handle',
+        handle: '@you',
+        ariaLabel: 'Open Instagram profile for @you',
         // TODO: Replace the homepage with the artist's Instagram profile URL.
         href: 'https://www.instagram.com/',
       },
       {
         platform: 'TikTok',
         icon: 'tiktok',
-        handle: '@your_handle',
-        ariaLabel: 'Open TikTok profile for @your_handle',
+        handle: '@you',
+        ariaLabel: 'Open TikTok profile for @you',
         // TODO: Replace the homepage with the artist's TikTok profile URL.
         href: 'https://www.tiktok.com/',
       },
       {
         platform: 'Telegram',
         icon: 'telegram',
-        handle: '@your_handle',
-        ariaLabel: 'Open Telegram profile for @your_handle',
+        handle: '@you',
+        ariaLabel: 'Open Telegram profile for @you',
         // TODO: Replace the homepage with the artist's Telegram profile URL.
         href: 'https://telegram.org/',
       },
       {
-        platform: 'Snapchat',
+        platform: 'Snap',
         icon: 'snapchat',
-        handle: '@your_handle',
-        ariaLabel: 'Open Snapchat profile for @your_handle',
+        handle: '@you',
+        ariaLabel: 'Open Snapchat profile for @you',
         // TODO: Replace the homepage with the artist's Snapchat profile URL.
         href: 'https://www.snapchat.com/',
       },
@@ -90,7 +90,7 @@ export const content = {
       src: '/images/avatar.svg',
       alt: 'Placeholder image: profile avatar',
     },
-    handle: '@your_handle',
+    handle: '@you',
     label: 'Circular profile',
   },
   note: {
@@ -108,7 +108,7 @@ export const content = {
         alt: 'Placeholder image: personal photo two',
       },
     ],
-    text: 'Your personal note goes here.',
+    text: 'A note from me.',
     label: 'Personal note',
   },
   samples: {

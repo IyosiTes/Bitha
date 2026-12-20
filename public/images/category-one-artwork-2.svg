@@ -1,8 +1,8 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" role="img" aria-label="Placeholder: Category One artwork 2">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" role="img" aria-label="Placeholder: Category One artwork 2">
   <rect width="600" height="700" fill="#DAC9AE"/>
-  <circle cx="300" cy="294" r="180" fill="#A18C73" opacity="0.55"/>
-  <path d="M84 216 Q300 -7 516 216 L516 541 L84 541 Z" fill="#641820" opacity="0.82"/>
-  <rect x="12" y="12" width="576" height="676" rx="28" fill="none" stroke="#2E110B" stroke-opacity="0.25" stroke-width="12"/>
+  <circle cx="300" cy="294" r="180" fill="#A18C73"/>
+  <path d="M84 216 Q300 -7 516 216 L516 541 L84 541 Z" fill="#641820"/>
+  <rect x="12" y="12" width="576" height="676" rx="28" fill="none" stroke="#641820" stroke-width="12"/>
   <text x="300" y="532" text-anchor="middle" fill="#DAC9AE" font-family="Georgia, serif" font-size="27" letter-spacing="4">IMAGE PLACEHOLDER</text>
   <text x="300" y="577" text-anchor="middle" fill="#2E110B" font-family="Georgia, serif" font-size="24">Category One artwork 2</text>
 </svg>
